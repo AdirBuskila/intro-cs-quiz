@@ -1,0 +1,30 @@
+/* array_algos-course widgets (w_array_algos.py), every class prefixed aa- */
+.aa-arr{display:flex;flex-direction:column;align-items:center;gap:4px;font-family:Consolas,monospace;direction:ltr}
+.aa-row{display:flex;gap:8px}
+.aa-cell{position:relative;display:grid;place-items:center;border:2px solid var(--line);border-radius:10px;
+  background:var(--card);color:#e2e6ff;box-sizing:border-box}
+.aa-cell>span{grid-area:1/1;position:relative;white-space:nowrap}
+.aa-ok{position:absolute;top:2px;left:2px;right:2px;bottom:2px;border-radius:8px;background:rgba(52,211,153,.30)}
+.aa-off{position:absolute;top:2px;left:2px;right:2px;bottom:2px;border-radius:8px;background:rgba(5,6,14,.55);
+  background-image:linear-gradient(135deg,transparent 46%,rgba(251,113,133,.55) 46%,rgba(251,113,133,.55) 54%,transparent 54%)}
+.aa-cur{position:absolute;top:-7px;left:-7px;right:-7px;bottom:-7px;border-radius:13px;border:4px solid var(--brand);
+  box-shadow:0 0 16px rgba(45,212,191,.5)}
+.aa-idx span{text-align:center;color:var(--muted);font-size:.55em}
+.aa-slot{display:grid;place-items:center;height:1.05em}
+.aa-ptr{grid-area:1/1;color:var(--warn);font-weight:700;font-size:.66em;white-space:nowrap}
+.aa-var{display:inline-flex;align-items:center;gap:.4em;font-family:Consolas,monospace;background:var(--card);
+  border:2px solid var(--line);border-radius:12px;padding:4px 20px;white-space:nowrap}
+.aa-vn{color:#a5f3fc}
+.aa-vv{display:inline-grid}
+.aa-vv>span{grid-area:1/1;color:var(--ok);font-weight:700}
+.aa-tab{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  font-family:Consolas,monospace;direction:ltr}
+.aa-tab th,.aa-tab td{padding:4px 22px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.aa-tab th{color:var(--muted);font-family:"Segoe UI",Arial,sans-serif;font-weight:600}
+.aa-tab tbody tr:last-child>*{border-bottom:none}
+.aa-row2{display:flex;gap:40px;align-items:center;justify-content:center;flex-wrap:wrap}
+.aa-grid{display:flex;flex-direction:column;gap:5px;font-family:Consolas,monospace;direction:ltr}
+.aa-grow{display:flex;gap:5px;align-items:center}
+.aa-gl{text-align:center;color:var(--muted);font-size:.6em}
+.aa-gc{position:relative;border:2px solid var(--line);border-radius:7px;background:var(--card);box-sizing:border-box}
+.aa-gf{position:absolute;top:3px;left:3px;right:3px;bottom:3px;border-radius:5px;background:var(--brand)}
