@@ -1,0 +1,21 @@
+/* shared C-code widgets (w_c.py), every class prefixed cc-. Fonts: Consolas for code, Segoe UI for Hebrew only. */
+code{font-family:Consolas,monospace;direction:ltr;unicode-bidi:isolate;color:#e2e6ff;white-space:nowrap}
+.sub code{color:#a5f3fc}
+.cc-code{background:#0d1022;border:1px solid var(--line);border-radius:14px;padding:12px 26px;font-family:Consolas,monospace;
+  line-height:1.42;color:#e2e6ff;white-space:pre;text-align:left;box-sizing:border-box}
+.cc-title{font-family:"Segoe UI",Arial,sans-serif;font-size:22px;color:var(--muted);margin-bottom:4px;direction:rtl;text-align:right}
+.cc-ln{position:relative}
+.cc-tx{position:relative}
+.cc-mark{position:absolute;top:0;bottom:0;left:-16px;right:-16px;border-radius:6px;background:rgba(45,212,191,.20);
+  border-left:5px solid var(--brand)}
+.cc-bad{position:absolute;top:0;bottom:0;left:-16px;right:-16px;border-radius:6px;background:rgba(251,113,133,.20);
+  border-left:5px solid var(--bad)}
+.cc-tag{position:relative;margin-left:22px;font-family:"Segoe UI",Arial,sans-serif;font-size:.8em;font-weight:700;
+  color:#0a0c18;background:var(--warn);border-radius:999px;padding:0 14px;direction:rtl;unicode-bidi:isolate}
+.cc-kw{color:#c084fc}
+.cc-num{color:#fbbf24}
+.cc-str{color:#86efac}
+.cc-cm{color:#7c84b8;font-style:italic}
+.cc-out{font-family:Consolas,monospace;background:#05060e;border:1px solid var(--line);border-radius:12px;padding:8px 22px;
+  color:#86efac;white-space:pre;direction:ltr;text-align:left}
+.cc-stack{display:flex;flex-direction:column;align-items:center;gap:26px;width:100%}

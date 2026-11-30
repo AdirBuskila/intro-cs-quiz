@@ -28,3 +28,6 @@ tools/verify/**/*.exe
 tools/verify/**/*.ilk
 tools/verify/**/*.pdb
 tools/verify/**/*.obj
+
+# rendered videos, review frames, TTS cache (regenerable)
+videos/out/
