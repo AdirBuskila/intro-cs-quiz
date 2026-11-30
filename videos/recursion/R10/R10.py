@@ -226,8 +226,7 @@ q2 = Scene("q2", "שאלה שנייה: העמק הקסום", [
     P("אבל אזור מוצף יקבל מים בחזרה מהשכן שלו, וזה יחזור על עצמו לנצח. לכן **מסמנים** אזור שכבר הוצף.",
       do=show("w-c4"), hold=0.4),
 ], stage=grid("g0", V),
-   panel=w_c.stem(Q2["id"], f"{m('int waterfill(int Valley[R][C], int CloudR, int CloudC, int CloudH)')}".replace(
-       "<code>", '<code style="font-size:21px">'))
+   panel=w_c.stem(Q2["id"], f"כתבו {m('waterfill')} רקורסיבית: כמה מים יורדים עד הצפה מלאה?")
          + st.card("w-c1", "rule", "🔑 זורמים למעלה, למטה, שמאלה וימינה")
          + st.card("w-c2", "rule", "🔑 רק לאזור <b>נמוך</b> מהענן")
          + st.card("w-c3", "ex", "מחזירים את כמות המים הכוללת")
@@ -261,9 +260,9 @@ q2c = Scene("q2c", "נריץ", [
     P("והשמונה לא מוצף: הוא בדיוק בגובה הענן. אותו קטן או שווה מהבסיס.", do=show("n-c4"), hold=0.5),
 ], stage='<div style="display:grid">' + f'<div style="grid-area:1/1">{grid("g6", V)}</div>'
          + f'<div style="grid-area:1/1" id="g8w">{grid("g8", V).replace(chr(34) + "g8" + chr(34) + " dir", chr(34) + "g8" + chr(34) + " class=" + chr(34) + "h" + chr(34) + " dir")}</div></div>',
-   panel=st.card("n-c1", "ex", m("waterfill(v, 1, 1, 6) = 3 + 2 + 1 = 6"))
+   panel=st.card("n-c1", "ex", f"ענן בגובה 6: {m('3 + 2 + 1 = 6')}")
          + st.card("n-c2", "trap", "⚠️ אזור נמוך שמוקף בגבוהים לא מוצף")
-         + st.card("n-c3", "ex", m("waterfill(v, 1, 1, 8) = 28"))
+         + st.card("n-c3", "ex", f"ענן בגובה 8: {m('28')}")
          + st.card("n-c4", "rule", f"🔑 {m('8 <= 8')}: לא מוצף"))
 
 recap = Scene("recap", "סיכום הקורס", [

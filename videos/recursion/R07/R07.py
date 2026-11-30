@@ -104,7 +104,7 @@ assert [n["args"][0] for n in TN] == [4, 3, 2, 1, 0, 1, 2, 1, 0]          # dept
 assert [n["val"] for n in TN] == [5, 3, 2, 1, 1, 1, 2, 1, 1]
 assert [n["args"][0] for n in TN].count(2) == 2                         # t(2) is computed twice
 w_c.check(T_SRC, 'printf("%d", t(4));', "5")
-T_TREE = tree_svg("tr", TN, lambda n: f"t({n['args'][0]})", w=900, dy=125, size=28)
+T_TREE = tree_svg("tr", TN, lambda n: f"t({n['args'][0]})", w=900, dy=92, size=26)
 T_TREE2 = tree_svg("tq", TN, lambda n: f"t({n['args'][0]})", w=900, dy=125, size=28)
 CALLS = {}
 for n in (10, 20, 30):
@@ -164,7 +164,7 @@ assert OUT == [1, 3, 2, 1] and len(QN) == 9
 assert [n["args"][0] for n in QN] == [3, 1, -1, 0, 2, 0, 1, -1, 0]
 w_c.check("int calls = 0;\n" + Q_SRC.replace("{\n    if", "{\n    calls++;\n    if", 1),
           'q(3); printf("| %d", calls);', "1 3 2 1 | 9")
-Q_TREE = tree_svg("qr", QN, lambda n: f"q({n['args'][0]})", w=1000, dy=118, size=25, show_val=False)
+Q_TREE = tree_svg("qr", QN, lambda n: f"q({n['args'][0]})", w=1000, dy=92, size=23, show_val=False)
 
 
 PRINTERS = [n["k"] for n in QN if n["args"][0] > 0]
@@ -207,7 +207,7 @@ tree = Scene("tree", "עץ הקריאות", [
       say="שלוש ועוד שתיים: טִי של ארבע מחזירה חמש."),
     P("המספרים הצהובים הם סדר הקריאות: לעומק קודם, משמאל לימין.", do=hide("tr-a0") + show("c-2"), hold=0.4),
 ], stage='<div class="cc-stack" style="gap:14px">'
-         f'<div id="t-code" class="h">{w_c.code("tc", T_SRC, size=26)}</div>{T_TREE}</div>',
+         f'<div id="t-code" class="h">{w_c.code("tc", T_SRC, size=20)}</div>{T_TREE}</div>',
    panel=st.card("c-1", "ex", m("t(4) = t(3) + t(2) = 3 + 2 = 5"))
          + st.card("c-2", "rule", "🔑 הקריאה הראשונה רצה <b>עד הסוף</b>, עם כל העץ שלה, ורק אז השנייה"))
 
@@ -268,7 +268,7 @@ exam = Scene("exam", "שאלה בסגנון מבחן", [
     P("ומספר הקריאות: סופרים את כל הצמתים בעץ, כולל הבסיסים. תשע קריאות.", do=show(*ids("qr", range(9), "o"), "x-c2")),
     P("המלכודת: לספור רק את הקריאות שמדפיסות, ולקבל ארבע. גם קריאה שחוזרת מיד היא קריאה.", do=show("x-c3"), hold=0.6),
 ], stage='<div class="cc-stack" style="gap:14px">'
-         f'<div style="display:flex;gap:30px;align-items:center"><div id="x-code" class="h">{w_c.code("xc", Q_SRC, size=24)}</div>'
+         f'<div style="display:flex;gap:30px;align-items:center"><div id="x-code" class="h">{w_c.code("xc", Q_SRC, size=19)}</div>'
          + qout("xo", OUT) + '</div>' + Q_TREE + '</div>',
    panel=w_c.stem(None, f"מה מדפיסה {m('q(3)')}, וכמה פעמים נקראת {m('q')} בסך הכול?")
          + st.card("x-c1", "ex", f"פלט: {m('1 3 2 1')}")
