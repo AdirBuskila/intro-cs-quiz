@@ -11,61 +11,71 @@ window.VIDEO_COURSE = {
      "id": "R01",
      "level": "C01",
      "title": "קריאה, בסיס וצעד",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "ahw49Qmt2-M"
     },
     {
      "id": "R02",
      "level": "C02",
      "title": "עוקבים אחרי ערכים מוחזרים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "o6Xy9QoKTr8"
     },
     {
      "id": "R03",
      "level": "C03",
      "title": "לפני או אחרי הקריאה: סדר ההדפסה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "gwN7Mu22-No"
     },
     {
      "id": "R04",
      "level": "C04",
      "title": "ספרות של מספר",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "IJj5iM5sf6Y"
     },
     {
      "id": "R05",
      "level": "C05",
      "title": "מערכים ברקורסיה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "j1bAyDzs6ZA"
     },
     {
      "id": "R06",
      "level": "C06",
      "title": "מחרוזות ברקורסיה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "Tnc6UKmOCtM"
     },
     {
      "id": "R07",
      "level": "C07",
      "title": "שתי קריאות: עץ קריאות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "QCOqMcvUUOI"
     },
     {
      "id": "R08",
      "level": "C08",
      "title": "מלכודות: בסיס שלא מושג ועוד",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "CdlMlzIYAoA"
     },
     {
      "id": "R09",
      "level": "C09",
      "title": "לכתוב פונקציה רקורסיבית",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "wevD-voW45s"
     },
     {
      "id": "R10",
      "level": "C10",
      "title": "מבחן גמר: שאלות אמיתיות",
-     "minutes": 6
+     "minutes": 6,
+     "youtube": "occj5NtUZz0"
     }
    ]
   },
@@ -78,55 +88,64 @@ window.VIDEO_COURSE = {
      "id": "S01",
      "level": "C01",
      "title": "תו הוא מספר, מחרוזת נגמרת ב-'\\0'",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "aa6KA6CboV4"
     },
     {
      "id": "S02",
      "level": "C02",
      "title": "לעבור על מחרוזת",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "X7E8ERwpK9Y"
     },
     {
      "id": "S03",
      "level": "C03",
      "title": "אותיות וספרות כמספרים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "qv-WuNuvgdc"
     },
     {
      "id": "S04",
      "level": "C04",
      "title": "פונקציות string.h והעתקה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "309_9MnXJ4I"
     },
     {
      "id": "S05",
      "level": "C05",
      "title": "שני אינדקסים: פלינדרום והיפוך",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "ErHd3kSotl4"
     },
     {
      "id": "S06",
      "level": "C06",
      "title": "מערך עזר של 26 מונים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "_PMI41Sq3RM"
     },
     {
      "id": "S07",
      "level": "C07",
      "title": "אינדקס שנגזר מהנתונים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "i9iH2xc-oM4"
     },
     {
      "id": "S08",
      "level": "C08",
      "title": "כתיבה במקום: קורא וכותב",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "RcCV-7TTB1M"
     },
     {
      "id": "S09",
      "level": "C09",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Fgc9np_kgJw"
     }
    ]
   },
@@ -139,49 +158,57 @@ window.VIDEO_COURSE = {
      "id": "M01",
      "level": "C01",
      "title": "שורה, עמודה, תא",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "vjOU8am6WYE"
     },
     {
      "id": "M02",
      "level": "C02",
      "title": "לעבור על כל התאים",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "S2WRsrCm2nI"
     },
     {
      "id": "M03",
      "level": "C03",
      "title": "סכום שורה וסכום עמודה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "vP5baqOAAFM"
     },
     {
      "id": "M04",
      "level": "C04",
      "title": "האלכסון הראשי והמשני",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Vk2pd8XK1L4"
     },
     {
      "id": "M05",
      "level": "C05",
      "title": "מטריצה כפרמטר לפונקציה",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "vduAecTh1h4"
     },
     {
      "id": "M06",
      "level": "C06",
      "title": "שכנים וגבולות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "V9ARu44Dcdw"
     },
     {
      "id": "M07",
      "level": "C07",
      "title": "הזזה, סימטריה וחיפוש",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "gu_znjGvuIo"
     },
     {
      "id": "M08",
      "level": "C08",
      "title": "מבחן גמר: מטריצות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "MMcicRQn3Qk"
     }
    ]
   },
@@ -194,49 +221,57 @@ window.VIDEO_COURSE = {
      "id": "A01",
      "level": "C01",
      "title": "סופרים איטרציות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "Upewp1xG_wk"
     },
     {
      "id": "A02",
      "level": "C02",
      "title": "לולאות מקוננות ולולאות שמחצות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "c8w069-t1qE"
     },
     {
      "id": "A03",
      "level": "C03",
      "title": "מערך ספירה",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "uh92NjFLLL0"
     },
     {
      "id": "A04",
      "level": "C04",
      "title": "מעבר יחיד וסכום רץ",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "bTI6zrDTzuY"
     },
     {
      "id": "A05",
      "level": "C05",
      "title": "שני מצביעים משני הקצוות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "FQDUKsqiRFY"
     },
     {
      "id": "A06",
      "level": "C06",
      "title": "שני מערכים ממוינים ומערך עם זוגות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "lfKAzBwKa4k"
     },
     {
      "id": "A07",
      "level": "C07",
      "title": "בוחרים שיטה לפי הדרישות",
-     "minutes": 4
+     "minutes": 4,
+     "youtube": "UaO1Dy8gmM8"
     },
     {
      "id": "A08",
      "level": "C08",
      "title": "בוס: שאלות מבחן אמיתיות",
-     "minutes": 5
+     "minutes": 5,
+     "youtube": "SWSdYrIMotk"
     }
    ]
   }

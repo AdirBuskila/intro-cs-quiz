@@ -690,13 +690,13 @@ console.log("8c. video course");
   // (b) two published videos (fake ids; the rest stay unpublished)
   const A = boot({ fakeYt: 2 }), w = A.window;
   const all = w.VIDEO_UI.all, pubIds = manifest.filter(v => !v.youtube).slice(0, 2).map(v => v.id);
-  assert(all.length === 2 + real.length && pubIds.every(id => all.some(v => v.id === id)), `with ids: the published videos are listed (${pubIds.join(", ")})`);
+  assert(all.length === pubIds.length + real.length && pubIds.every(id => all.some(v => v.id === id)), `with ids: the published videos are listed (${pubIds.join(", ")})`);
   assert(A.$$(".vid-entry").every(el => el.style.display !== "none"), "with ids: header entry and promo card are shown");
   A.click(A.$("#vidEntry"));
   assert(A.visible(A.$("#screen-video")) && A.visible(A.$("#vidListView")), "header entry opens the video list");
   assert(A.$$("#vidCourses .vid-row").length === all.length, `video list shows exactly the ${all.length} published videos`);
   const unpub = manifest.find(v => !all.some(x => x.id === v.id));
-  assert(!A.$(`.vid-row[data-vid="${unpub.id}"]`), `unpublished ${unpub.id} is not in the list`);
+  if (unpub) assert(!A.$(`.vid-row[data-vid="${unpub.id}"]`), `unpublished ${unpub.id} is not in the list`);   // none left once every video is published
   A.click(A.$(`.vid-row[data-vid="${all[0].id}"]`));
   const ifr = A.$("#vidFrame iframe");
   assert(A.visible(A.$("#vidPlayView")) && !!ifr && ifr.getAttribute("src").startsWith(`https://www.youtube-nocookie.com/embed/${all[0].youtube}`), "youtube id -> youtube-nocookie embed");
@@ -716,10 +716,12 @@ console.log("8c. video course");
   assert(A.visible(A.$("#crsLessonView")), "back from the player returns to the lesson");
   w.VIDEO_UI.openVideo(all[0].id); A.click(A.$("#brandHome"));
   assert(!A.visible(A.$("#screen-video")) && A.visible(A.$("#screen-start")), "brand click from the player goes home");
-  assert(!w.VIDEO_UI.lessonButtons(unpub.level, unpub.cid).includes(`data-vid="${unpub.id}"`), `lesson ${unpub.level} has no button for unpublished ${unpub.id}`);
-  const E = boot({ fakeYt: 2, search: `?video=${unpub.id}` });
-  assert(!E.visible(E.$("#vidPlayView")), `?video=${unpub.id} (unpublished) does not open the player`);
-  assert(E.errors.length === 0, "unpublished deep link: no errors");
+  if (unpub) {
+    assert(!w.VIDEO_UI.lessonButtons(unpub.level, unpub.cid).includes(`data-vid="${unpub.id}"`), `lesson ${unpub.level} has no button for unpublished ${unpub.id}`);
+    const E = boot({ fakeYt: 2, search: `?video=${unpub.id}` });
+    assert(!E.visible(E.$("#vidPlayView")), `?video=${unpub.id} (unpublished) does not open the player`);
+    assert(E.errors.length === 0, "unpublished deep link: no errors");
+  }
   const D = boot({ fakeYt: 2, search: `?video=${all[1].id}` });
   assert(D.visible(D.$("#vidPlayView")) && D.$("#vidHead").textContent.includes(all[1].id), "?video=<ID> deep link opens the player");
   assert(D.errors.length === 0, "video deep link: no errors" + (D.errors.length ? ": " + D.errors.join(" | ") : ""));
